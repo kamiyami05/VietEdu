@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Nunito', 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    --font-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    line-height: 1.65;
+    background-color: #f4f9f6;
+    color: #0f172a;
+  }
+
+  html.large-text-mode {
+    font-size: 18px;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Tactile card bottom-lip style inspired by physical classroom blocks */
+.card-garden {
+  background-color: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-bottom-width: 4px;
+  border-radius: 1.25rem;
+}
+
+.btn-tactile {
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+  border-bottom-width: 4px;
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+/* Soft notebook grid subtle texture for lesson boards */
+.notebook-paper {
+  background-color: #fffef9;
+  background-image: radial-gradient(#cbd5e1 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+}

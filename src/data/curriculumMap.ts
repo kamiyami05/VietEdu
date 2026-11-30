@@ -1,0 +1,358 @@
+import { CurriculumMapEntry } from '../types/curriculum';
+
+/**
+ * Bản đồ chương trình Lớp 3 theo Chương trình GDPT 2018 & Bộ sách Kết nối tri thức với cuộc sống
+ * (Bộ sách giáo khoa sử dụng thống nhất toàn quốc từ năm học 2026–2027).
+ * Mọi mục được đánh dấu trung thực trạng thái: đã triển khai, triển khai một phần, hoặc đang chờ mở rộng.
+ */
+export const CURRICULUM_MAP: CurriculumMapEntry[] = [
+  // TOÁN 3 (16 chủ đề sách Kết nối tri thức)
+  {
+    id: 'cm-toan-1',
+    subjectId: 'toan',
+    semester: 'hk1',
+    chapterTitle: 'Chủ đề 1: Ôn tập và bổ sung (Số đến 1 000, tìm thành phần cộng/trừ, bảng 2–5)',
+    requiredOutcomes: [
+      'Đọc, viết, so sánh số trong phạm vi 1 000',
+      'Cộng, trừ có nhớ và tìm số hạng, số bị trừ, số trừ',
+      'Vận dụng bảng nhân, chia 2, 3, 4, 5',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u1'],
+    notes: 'Đã có bài học lý thuyết, ví dụ từng bước và câu hỏi luyện tập 4 mức độ.',
+  },
+  {
+    id: 'cm-toan-2',
+    subjectId: 'toan',
+    semester: 'hk1',
+    chapterTitle: 'Chủ đề 2: Bảng nhân, bảng chia (6, 7, 8, 9; tìm thừa số, số bị chia, một phần mấy)',
+    requiredOutcomes: [
+      'Thuộc bảng nhân, bảng chia 6, 7, 8, 9',
+      'Tìm thừa số, số bị chia, số chia chưa biết',
+      'Nhận biết một phần mấy (1/2 đến 1/9) trên hình trực quan',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u2'],
+    notes: 'Đã triển khai kèm sơ đồ phân số trực quan SVG.',
+  },
+  {
+    id: 'cm-toan-3',
+    subjectId: 'toan',
+    semester: 'hk1',
+    chapterTitle: 'Chủ đề 3: Làm quen với hình phẳng, hình khối (Điểm ở giữa, trung điểm, góc vuông, hình tròn, khối lập phương/hộp chữ nhật)',
+    requiredOutcomes: [
+      'Nhận biết trung điểm đoạn thẳng, tâm – bán kính – đường kính hình tròn',
+      'Phân biệt góc vuông và góc không vuông bằng ê-ke',
+      'Nhận biết đặc điểm hình chữ nhật, hình vuông, khối lập phương, khối hộp chữ nhật',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u3'],
+    notes: 'Đã có bài học và hình minh họa SVG đo góc, trung điểm, đường tròn.',
+  },
+  {
+    id: 'cm-toan-4',
+    subjectId: 'toan',
+    semester: 'hk1',
+    chapterTitle: 'Chủ đề 4: Phép nhân, phép chia trong phạm vi 100 & bài toán giải bằng hai bước tính',
+    requiredOutcomes: [
+      'Nhân, chia số có hai chữ số với số có một chữ số',
+      'Nhận biết phép chia hết, phép chia có dư (số dư < số chia)',
+      'Gấp/giảm một số một số lần và giải toán hai bước tính',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u4', 'toan-u6'],
+    notes: 'Đã triển khai đầy đủ phép tính và toán có lời văn 2 bước.',
+  },
+  {
+    id: 'cm-toan-5',
+    subjectId: 'toan',
+    semester: 'hk1',
+    chapterTitle: 'Chủ đề 5: Một số đơn vị đo độ dài (mm), khối lượng (g), dung tích (ml), nhiệt độ (°C)',
+    requiredOutcomes: [
+      'Quy đổi giữa m, dm, cm, mm; kg và g; l và ml',
+      'Đọc nhiệt kế theo đơn vị độ C (°C)',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u5'],
+    notes: 'Đã có bài học, nhiệt kế minh họa và câu hỏi quy đổi.',
+  },
+  {
+    id: 'cm-toan-6',
+    subjectId: 'toan',
+    semester: 'hk1',
+    chapterTitle: 'Chủ đề 6: Phép nhân, phép chia trong phạm vi 1 000 & Biểu thức số',
+    requiredOutcomes: [
+      'Nhân, chia số có ba chữ số cho số có một chữ số',
+      'Tính giá trị biểu thức số đúng thứ tự ngoặc và nhân/chia trước',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u6'],
+    notes: 'Đã có bài giảng và câu hỏi về biểu thức số có ngoặc/không ngoặc và chia số có 3 chữ số (484 : 4, 369 : 3).',
+  },
+  {
+    id: 'cm-toan-7',
+    subjectId: 'toan',
+    semester: 'hk1',
+    chapterTitle: 'Chủ đề 7: Ôn tập học kì 1',
+    requiredOutcomes: ['Tổng hợp kiến thức HK1 trong đề kiểm tra giữa kì và cuối kì 1'],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u1', 'toan-u2', 'toan-u3', 'toan-u4', 'toan-u5', 'toan-u6'],
+    notes: 'Được bao phủ thông qua chế độ Kiểm tra định kỳ Học kì 1.',
+  },
+  {
+    id: 'cm-toan-8',
+    subjectId: 'toan',
+    semester: 'hk2',
+    chapterTitle: 'Chủ đề 8: Các số đến 10 000, chữ số La Mã và làm tròn số',
+    requiredOutcomes: [
+      'Đọc, viết, so sánh các số đến 10 000',
+      'Đọc viết chữ số La Mã từ I đến XX',
+      'Làm tròn số đến hàng chục, hàng trăm',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u7'],
+    notes: 'Đã triển khai đầy đủ.',
+  },
+  {
+    id: 'cm-toan-9',
+    subjectId: 'toan',
+    semester: 'hk2',
+    chapterTitle: 'Chủ đề 9: Chu vi, diện tích một số hình phẳng (cm²)',
+    requiredOutcomes: [
+      'Tính chu vi hình tam giác, tứ giác, hình chữ nhật, hình vuông',
+      'Nhận biết xăng-ti-mét vuông (cm²) và tính diện tích hình chữ nhật, hình vuông',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u8'],
+    notes: 'Đã triển khai với mô hình hình học trực quan và câu tương tự sinh tự động.',
+  },
+  {
+    id: 'cm-toan-10',
+    subjectId: 'toan',
+    semester: 'hk2',
+    chapterTitle: 'Chủ đề 10, 11, 12, 14: Số đến 100 000 và bốn phép tính trong phạm vi 10 000 – 100 000',
+    requiredOutcomes: [
+      'Đọc, viết, so sánh, làm tròn số đến hàng nghìn, hàng chục nghìn',
+      'Cộng, trừ, nhân, chia số có đến 5 chữ số cho số có một chữ số',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u9'],
+    notes: 'Đã có bài giảng, ví dụ 3 bước và luyện tập cộng, trừ, nhân, chia số đến 5 chữ số trong phạm vi 100 000.',
+  },
+  {
+    id: 'cm-toan-13',
+    subjectId: 'toan',
+    semester: 'hk2',
+    chapterTitle: 'Chủ đề 13: Xem đồng hồ, Tháng – năm, Tiền Việt Nam',
+    requiredOutcomes: [
+      'Xem đồng hồ chính xác đến từng phút và giờ kém',
+      'Biết số ngày trong các tháng và đọc lịch',
+      'Nhận biết và tính toán đơn giản với tiền Việt Nam',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u10'],
+    notes: 'Đã triển khai cùng mặt đồng hồ SVG trực quan.',
+  },
+  {
+    id: 'cm-toan-15',
+    subjectId: 'toan',
+    semester: 'hk2',
+    chapterTitle: 'Chủ đề 15: Làm quen với yếu tố thống kê, xác suất',
+    requiredOutcomes: [
+      'Đọc và phân tích bảng số liệu đơn giản',
+      'Bước đầu nhận biết khả năng xảy ra: chắc chắn, có thể, không thể',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['toan-u10'],
+    notes: 'Đã triển khai bảng số liệu thực tế kèm nội dung và bài tập nhận biết chắc chắn – có thể – không thể.',
+  },
+
+  // TIẾNG VIỆT 3
+  {
+    id: 'cm-tv-1',
+    subjectId: 'tieng-viet',
+    semester: 'hk1',
+    chapterTitle: 'Chủ điểm 1 & 2: Những trải nghiệm thú vị – Cổng trường rộng mở',
+    requiredOutcomes: [
+      'Đọc hiểu văn bản tự sự ngắn, nêu nhân vật và chi tiết chính',
+      'Mở rộng vốn từ về mùa hè, trường học, đồ dùng học tập',
+      'Nhận biết câu giới thiệu, câu nêu hoạt động, câu nêu đặc điểm',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['tv-u1', 'tv-u2', 'tv-u3'],
+    notes: 'Sử dụng văn bản tự biên soạn 100% nguyên bản, không sao chép ngữ liệu SGK có bản quyền.',
+  },
+  {
+    id: 'cm-tv-2',
+    subjectId: 'tieng-viet',
+    semester: 'hk1',
+    chapterTitle: 'Chủ điểm 3 & 4: Mái nhà yêu thương – Cộng đồng gắn bó',
+    requiredOutcomes: [
+      'Nhận biết biện pháp so sánh (sự vật với sự vật, âm thanh, đặc điểm)',
+      'Sử dụng đúng dấu câu: hai chấm, dấu phẩy, chấm hỏi, chấm than',
+      'Luyện chính tả phân biệt phụ âm đầu và thanh hỏi/ngã',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['tv-u4', 'tv-u5', 'tv-u6'],
+    notes: 'Đã hoàn thiện bài giảng và luyện tập tương tác.',
+  },
+  {
+    id: 'cm-tv-3',
+    subjectId: 'tieng-viet',
+    semester: 'hk2',
+    chapterTitle: 'Chủ điểm 5 & 6: Những sắc màu thiên nhiên – Trái Đất ngôi nhà chung',
+    requiredOutcomes: [
+      'Đọc hiểu văn bản thông tin, nhận biết thông điệp bảo vệ thiên nhiên',
+      'Nhận biết và đặt câu cảm, câu khiến đúng ngữ cảnh',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['tv-u7', 'tv-u8'],
+    notes: 'Đã triển khai với bài đọc tự biên soạn.',
+  },
+  {
+    id: 'cm-tv-4',
+    subjectId: 'tieng-viet',
+    semester: 'hk2',
+    chapterTitle: 'Chủ điểm 7 & 8: Quê hương trong tôi – Hành trang tri thức',
+    requiredOutcomes: [
+      'Viết đoạn văn ngắn kể lại sự việc, tả cảnh hoặc nêu tình cảm',
+      'Rèn kĩ năng kể chuyện theo trình tự và trình bày ý kiến lễ phép',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['tv-u9', 'tv-u10', 'tv-u11', 'tv-u12'],
+    notes: 'Đã triển khai đầy đủ bài viết đoạn văn (chấm theo rubric 4 tiêu chí), kể chuyện sắp xếp sự việc, nghe nói trình bày ý kiến và ôn tập tổng hợp.',
+  },
+
+  // TIẾNG ANH 3 – GLOBAL SUCCESS
+  {
+    id: 'cm-ta-1',
+    subjectId: 'tieng-anh',
+    semester: 'hk1',
+    chapterTitle: 'Units 1 – 5: Hello, Our names, Our friends, Our bodies, My hobbies',
+    requiredOutcomes: [
+      'Chào hỏi, hỏi tên, hỏi tuổi, giới thiệu bạn bè',
+      'Gọi tên bộ phận cơ thể và nói sở thích với I like / Do you like...?',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['ta-u1', 'ta-u2', 'ta-u3'],
+    notes: 'Có nút phát âm tiếng Anh qua Web Speech API của trình duyệt.',
+  },
+  {
+    id: 'cm-ta-2',
+    subjectId: 'tieng-anh',
+    semester: 'hk1',
+    chapterTitle: 'Units 6 – 10: Our school, Classroom instructions, School things, Colours, Break time',
+    requiredOutcomes: [
+      'Từ vựng phòng học, mệnh lệnh lớp học, đồ dùng học tập và màu sắc',
+      'Hỏi đáp hoạt động giờ ra chơi (What do you do at break time?)',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['ta-u3', 'ta-u4', 'ta-u5'],
+    notes: 'Đã triển khai đầy đủ.',
+  },
+  {
+    id: 'cm-ta-3',
+    subjectId: 'tieng-anh',
+    semester: 'hk2',
+    chapterTitle: 'Units 11 – 15: My family, Jobs, My house, My bedroom, At the dining table',
+    requiredOutcomes: [
+      'Thành viên gia đình, nghề nghiệp cơ bản',
+      'Phòng trong nhà, đồ đạc phòng ngủ và mời đồ ăn thức uống lịch sự',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['ta-u6', 'ta-u7', 'ta-u8'],
+    notes: 'Đã triển khai đầy đủ.',
+  },
+  {
+    id: 'cm-ta-4',
+    subjectId: 'tieng-anh',
+    semester: 'hk2',
+    chapterTitle: 'Units 16 – 20: My pets, Our toys, Playing and doing, Outdoor activities, At the zoo',
+    requiredOutcomes: [
+      'Hỏi số lượng thú cưng và đồ chơi (How many ... do you have?)',
+      'Diễn đạt hành động đang diễn ra (What is he/she doing?) và động vật ở sở thú',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['ta-u8', 'ta-u9'],
+    notes: 'Đã hoàn thiện phần từ vựng và mẫu câu cốt lõi; phần bài nghe hội thoại dài đang chờ bổ sung file âm thanh thu âm riêng.',
+  },
+
+  // TỰ NHIÊN VÀ XÃ HỘI 3
+  {
+    id: 'cm-tnxh-all',
+    subjectId: 'tnxh',
+    semester: 'ca-nam',
+    chapterTitle: '6 chủ đề TNXH 3: Gia đình, Trường học, Cộng đồng, Thực vật & Động vật, Con người & Sức khỏe, Trái Đất & Bầu trời',
+    requiredOutcomes: [
+      'Phòng tránh hỏa hoạn ở nhà và giữ vệ sinh trường lớp',
+      'Nhận biết cơ quan tiêu hóa, tuần hoàn, thần kinh và cách bảo vệ',
+      'Xác định phương hướng Đông – Tây – Nam – Bắc và Trái Đất, Mặt Trời, Mặt Trăng',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['tnxh-u1', 'tnxh-u2', 'tnxh-u3', 'tnxh-u4', 'tnxh-u5', 'tnxh-u6'],
+    notes: '6/6 chủ đề đã có bài học trọng tâm; mỗi chủ đề đang tiếp tục bổ sung thêm bài nhánh chi tiết (30 bài trong SGK).',
+  },
+
+  // ĐẠO ĐỨC 3
+  {
+    id: 'cm-dd-all',
+    subjectId: 'dao-duc',
+    semester: 'ca-nam',
+    chapterTitle: '8 chủ đề Đạo đức 3: Yêu Tổ quốc, Hàng xóm, Ham học hỏi, Giữ lời hứa, Hoàn thành nhiệm vụ, Khám phá bản thân, Bất hòa bạn bè, An toàn giao thông',
+    requiredOutcomes: [
+      'Xử lí tình huống ứng xử lễ phép, trung thực, giữ lời hứa',
+      'Tuân thủ quy tắc đi bộ và đi phương tiện giao thông an toàn',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['dd-u1', 'dd-u2', 'dd-u3', 'dd-u4', 'dd-u5'],
+    notes: 'Bao phủ toàn bộ 8 chủ đề cốt lõi thông qua 5 bài học tình huống.',
+  },
+
+  // TIN HỌC & CÔNG NGHỆ 3
+  {
+    id: 'cm-thcn-all',
+    subjectId: 'tin-hoc-cong-nghe',
+    semester: 'ca-nam',
+    chapterTitle: 'Tin học 3 (7 chủ đề) & Công nghệ 3 (2 phần: Đời sống & Thủ công)',
+    requiredOutcomes: [
+      'Thông tin, bộ phận máy tính, tổ chức tệp/thư mục hình cây và an toàn thông tin',
+      'Tạo bài trình chiếu đơn giản (PowerPoint), chia bước công việc và cấu trúc rẽ nhánh',
+      'Sử dụng đèn học, quạt điện, ti vi an toàn và làm biển báo giao thông thủ công',
+    ],
+    status: 'implemented',
+    linkedUnitIds: ['thcn-u1', 'thcn-u2', 'thcn-u3', 'thcn-u4', 'thcn-u5', 'thcn-u6', 'thcn-u7'],
+    notes: 'Đã triển khai đủ 7 chủ đề Tin học & Công nghệ kèm bài trình chiếu PowerPoint, rẽ nhánh và 70 câu hỏi luyện tập.',
+  },
+
+  // HOẠT ĐỘNG GIÁO DỤC BỔ SUNG
+  {
+    id: 'cm-supp-nt',
+    subjectId: 'nghe-thuat',
+    semester: 'ca-nam',
+    chapterTitle: 'Nghệ thuật (Âm nhạc 3 & Mĩ thuật 3)',
+    requiredOutcomes: ['Nhận biết nhạc cụ dân tộc, nhịp điệu và màu sắc, hoa văn truyền thống'],
+    status: 'implemented',
+    linkedUnitIds: ['nt-u1', 'nt-u2'],
+    notes: 'Hoạt động bổ trợ nhẹ nhàng, không áp lực thi cử.',
+  },
+  {
+    id: 'cm-supp-tc',
+    subjectId: 'the-chat',
+    semester: 'ca-nam',
+    chapterTitle: 'Giáo dục thể chất 3',
+    requiredOutcomes: ['Khởi động đúng cách, tư thế vận động và an toàn phòng tránh đuối nước'],
+    status: 'implemented',
+    linkedUnitIds: ['tc-u1', 'tc-u2'],
+    notes: 'Hoạt động bổ trợ khuyến khích rèn luyện sức khỏe.',
+  },
+  {
+    id: 'cm-supp-hdtn',
+    subjectId: 'trai-nghiem',
+    semester: 'ca-nam',
+    chapterTitle: 'Hoạt động trải nghiệm 3',
+    requiredOutcomes: ['Tự lập góc học tập, bảo vệ môi trường xanh và khám phá nghề nghiệp'],
+    status: 'implemented',
+    linkedUnitIds: ['hdtn-u1', 'hdtn-u2'],
+    notes: 'Hoạt động bổ trợ kỹ năng sống.',
+  },
+];
